@@ -23,7 +23,13 @@ User accounts, roles, permissions and segregation of duties, as at 31 December 2
 - `data/sod_rules.csv`: duties that one person should not hold together
 
 ## Findings
-Assessment in progress.
+Finding 1: Former employee's account still active (High)
+
+Finding: U04, an HR Officer, left on 30 September 2026. The account was still active at the review date and was last used on 12 November 2026.
+
+Risk: Because the account stayed active, someone could view or change employee records, leading to privacy breaches or financial loss.
+
+Recommendation: Disable the account immediately. Investigate what was viewed, changed or downloaded after 30 September. HR should notify IT before an employee's last day so that access is removed on that day.
 
 ## Limitations
 The data is synthetic and small, so the results do not describe any real organisation.
