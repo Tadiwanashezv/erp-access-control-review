@@ -1,1 +1,6 @@
-
+erp_role,create_supplier,raise_po,approve_po,record_goods_received,approve_payment,edit_employee_records,manage_users,post_journals
+Finance,Yes,No,No,No,Yes,No,No,Yes
+Procurement,No,Yes,Yes,No,No,No,No,No
+Stores,No,No,No,Yes,No,No,No,No
+HR,No,No,No,No,No,Yes,No,No
+IT Admin,No,No,No,No,No,No,Yes,Yes
