@@ -1,1 +1,6 @@
-
+user_id,job_title,department,erp_role,employment_status,date_left,account_status,last_login
+U01,Finance Officer,Finance,Finance,Employed,,Active,2026-12-30
+U02,Procurement Officer,Procurement,Procurement,Employed,,Active,2026-12-29
+U03,Stores Clerk,Stores,Stores,Employed,,Active,2026-12-31
+U04,HR Officer,HR,HR,Left,2026-09-30,Active,2026-11-12
+U05,IT Administrator,IT,IT Admin,Employed,,Active,2026-12-31
