@@ -1,0 +1,5 @@
+rule_id,permission_a,permission_b,risk
+SOD01,create_supplier,approve_payment,A fake supplier could be created and paid
+SOD02,raise_po,approve_po,A person could approve their own purchase
+SOD03,record_goods_received,approve_payment,Payment could be made for goods never received
+SOD04,manage_users,post_journals,A person could grant access and change financial records
