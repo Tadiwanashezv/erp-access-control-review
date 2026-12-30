@@ -39,5 +39,13 @@ Risk: Because one person controls both steps, a false supplier could be created 
 
 Recommendation: Remove supplier creation from the Finance role and give it to someone who cannot approve payments. Until then, a manager should review new suppliers and payments regularly.
 
+### Finding 3: Procurement Officer can raise and approve purchase orders (Medium)
+
+**Finding:** The Procurement role, held by U02 (Procurement Officer), can both raise and approve purchase orders. This breaks segregation of duties rule SOD02, shown by comparing `role_permissions.csv` with `users.csv`. No evidence of misuse was identified, and past purchase orders were not tested.
+
+**Risk:** Because no second person has to approve an order, U02 could buy goods the company does not need, accept inflated prices, favour a particular supplier or receive kickbacks. This could lead to financial loss and unfair supplier selection. The rating is Medium because U02 cannot also approve the payment.
+
+**Recommendation:** The department that needs the goods should submit a request. Procurement should obtain quotations and raise the purchase order, and a separate manager should approve it. The ERP should block users from approving their own orders. Past orders raised and approved by U02 should be reviewed to confirm they were needed and fairly priced.
+
 ## Limitations
 The data is synthetic and small, so the results do not describe any real organisation.
