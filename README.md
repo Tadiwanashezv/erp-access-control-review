@@ -31,5 +31,13 @@ Risk: Because the account stayed active, someone could view or change employee r
 
 Recommendation: Disable the account immediately. Investigate what was viewed, changed or downloaded after 30 September. HR should notify IT before an employee's last day so that access is removed on that day.
 
+Finding 2: Finance Officer can create suppliers and approve payments (High)
+
+Finding: The Finance role, held by U01, can both create suppliers and approve payments. This breaks segregation of duties rule SOD01. No evidence of misuse was identified, and transactions were not tested.
+
+Risk: Because one person controls both steps, a false supplier could be created and paid, leading to financial loss. The role can also post journals, which could be used to hide this.
+
+Recommendation: Remove supplier creation from the Finance role and give it to someone who cannot approve payments. Until then, a manager should review new suppliers and payments regularly.
+
 ## Limitations
 The data is synthetic and small, so the results do not describe any real organisation.
